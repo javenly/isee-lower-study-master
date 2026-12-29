@@ -25,16 +25,16 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'ISEE Lower Study Master',
+  title: 'ISEE Lower VocabMaster',
   description: 'Master ISEE Lower (Grades 5–6) vocabulary and synonyms with spaced flashcards, Wordbank priorities, and study games.',
   openGraph: {
-    title: 'ISEE Lower Study Master',
+    title: 'ISEE Lower VocabMaster',
     description: 'Master ISEE Lower (Grades 5–6) vocabulary and synonyms with spaced flashcards, Wordbank priorities, and study games.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'ISEE Lower Study Master',
+    title: 'ISEE Lower VocabMaster',
     description: 'Master ISEE Lower (Grades 5–6) vocabulary and synonyms with spaced flashcards, Wordbank priorities, and study games.',
   },
 };

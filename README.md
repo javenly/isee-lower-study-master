@@ -1,4 +1,4 @@
-# ISEE Lower Study Master
+# ISEE Lower VocabMaster
 
 Standalone Next.js Node app (Capacitor-ready — `appId: com.javenly.iseelower`).
 
@@ -17,5 +17,5 @@ npm run start
 
 ## Future Capacitor setup (not added yet)
 When you're ready to wrap this app with Capacitor, use:
-- App name: `ISEE Lower Study Master`
+- App name: `ISEE Lower VocabMaster`
 - App ID: `com.javenly.iseelower`
